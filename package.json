@@ -1,0 +1,32 @@
+{
+  "name": "mailinjectcheck",
+  "version": "0.1.0",
+  "description": "Audit code for email header injection shapes in mailer calls",
+  "type": "module",
+  "main": "src/index.js",
+  "bin": {
+    "mailinjectcheck": "bin/mailinjectcheck.js"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "email-header-injection",
+    "mail",
+    "header-injection",
+    "security",
+    "audit",
+    "linter"
+  ],
+  "license": "MIT",
+  "author": "Siddharth Srivastava"
+}
